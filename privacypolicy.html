@@ -47,7 +47,7 @@
 <main>
     <header>
         <h1>Privacy Policy</h1>
-        <p class="effective-date"><strong>Effective date:</strong> 23 November 2026</p>
+        <p class="effective-date"><strong>Effective date:</strong> 23 December 2026</p>
     </header>
 
     <section>
@@ -56,7 +56,8 @@
             <strong>In short</strong>
             <ul>
                 <li>You don't need an account. Your shopping lists are stored on your phone.</li>
-                <li>If you choose to share a list with family by link, you sign in with Google and that list is stored online so they can see it and tick items.</li>
+                <li>If you choose to share a list with family by link, you sign in with Google and that list is stored online so they can see it and tick items. Family members can open a shared list with just their first name.</li>
+                <li>If you scan a paper list, the photo is read by Google Gemini to find the items and is not stored.</li>
                 <li>Items you add yourself (and an optional photo) are sent to us to improve the product catalog.</li>
                 <li>We use Google Firebase to understand app usage and fix crashes, and to measure how well our own List2Cart ads on Google work.</li>
                 <li>No ads inside the App, no location tracking, and we never sell your data.</li>
@@ -82,28 +83,35 @@
         <p>We use this only to review and improve the List2Cart catalog (for example, adding commonly requested products). It is not used for advertising and is not linked to your identity. We keep it only as long as needed for that review.</p>
 
         <h3>b. Family sharing (optional account)</h3>
-        <p>Sharing a list by link is optional. To use it, you sign in with your Google account. We then receive:</p>
+        <p>Sharing a list by link is optional. To share your own list, you sign in with your Google account. To open a list someone shared with you, you can either sign in with Google or just type your first name (a guest account with no email). We then receive:</p>
         <ul>
-            <li>your name, email address and profile photo link from Google;</li>
+            <li>if you sign in with Google: your name, email address and profile photo link from Google; if you continue as a guest: only the name you type;</li>
             <li>the lists you choose to share as a live link: list name, item names, quantities, notes, catalog item images, and which items are ticked;</li>
             <li>which shared lists you have opened, and who ticked which item.</li>
         </ul>
         <p>A shared list can be seen by anyone who has its link, so share it only with people you trust. People who open it in the app see your first name and can tick items; only you can change the list. Photos you added to your own items stay on your phone and are not uploaded. Your other lists stay on your phone.</p>
         <p>Shared lists are deleted automatically 10 days after their last update (an edit or a tick). You can also stop sharing a list at any time (Share → Stop sharing), which deletes its online copy right away. You can delete your account in the app (Menu → Delete account) or as described at <a href="https://www.list2cart.in/delete-account.html">list2cart.in/delete-account.html</a>; this deletes your account and all lists you shared.</p>
 
-        <h3>c. Product catalog</h3>
+        <h3>c. Scanning a paper list (photo scan)</h3>
+        <p>If you choose "Scan a paper list", the photo you take or pick is reduced in size and sent over an encrypted connection to our server, which passes it to Google's Gemini API to read the item names and quantities. The items found are shown to you to check before anything is added to your list. The photo is not stored by us and is not used for anything else; under Google's paid Gemini API terms it is not used to train Google's models. To limit misuse, we count how many scans each install makes per day, using the same random install ID described above (not your name, phone number or device ID). Photo scan is optional; please don't photograph anything other than a shopping list.</p>
+
+        <h3>d. Name corrections</h3>
+        <p>Item names in Telugu, Hindi, Kannada, Tamil and Gujarati were translated with AI. If you tap the * next to a name and send the correct word, we receive the language, the item, the name shown, the word you typed, the App version and the random install ID. We use this only to correct item names for everyone.</p>
+
+        <h3>e. Product catalog</h3>
         <p>The App downloads the product catalog from our server. This request does not include personal information, although our hosting provider may process your IP address to deliver it.</p>
 
-        <h3>d. Usage and crash information</h3>
+        <h3>f. Usage and crash information</h3>
         <p>We use Google Firebase Analytics and Firebase Crashlytics to understand which features are used and to fix problems. They collect information such as app interactions, device model, operating system version, app instance identifiers, a device identifier, and crash logs. This information helps us improve the App.</p>
         <p>We also link Firebase Analytics to Google Ads, which we use to advertise List2Cart. This lets Google measure which of our ads lead to installs and to people actually using the App (for example, adding their first item), and helps Google show our ads to people likely to find the App useful. It does not include your lists, item names, photos or shop details. The App itself shows no ads, and we do not sell your information. You can limit ad personalisation in your Google account settings or reset your phone's advertising ID in Android settings.</p>
-        <p><strong>Users in the EEA, UK and Switzerland.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, the App asks for your permission first. Until you choose "Allow", and if you choose "No thanks", Google Analytics for Firebase is told that consent is denied for analytics storage, ad storage, ad user data and ad personalisation, so this information is not used to measure or personalise ads. You can change your choice at any time in the App (Menu → Privacy choices).</p>
+        <p><strong>Users in the EEA, UK and Switzerland.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, the App asks for your permission first. Until you choose "Allow", and if you choose "No thanks", Google Analytics for Firebase is told that consent is denied for analytics storage, ad storage, ad user data and ad personalisation, so this information is not used to measure or personalise ads. You can change your choice at any time in the App (Menu → Privacy Choices).</p>
     </section>
 
     <section>
         <h2>3. Permissions</h2>
         <ul>
-            <li><strong>Camera</strong> – only when you choose to take a photo of an item you are adding.</li>
+            <li><strong>Camera</strong> – only when you choose to take a photo of an item you are adding, or of a paper list to scan.</li>
+            <li><strong>Notifications</strong> – for the optional weekly reminder to plan your groceries (Saturday 10 AM by default). You can change the day and time or turn it off in Menu → Weekly Reminder. Reminders are created on your phone; we do not send them from a server.</li>
             <li><strong>Microphone</strong> – only when you tap the microphone for voice search. Speech is converted to text by your phone's speech recognition service (usually Google) and the App only receives the recognized text.</li>
             <li><strong>Photos</strong> – when you choose "Choose from gallery", Android's photo picker gives the App access only to the single photo you select.</li>
             <li><strong>Contacts picker</strong> – when adding a shop under "My Shops", you can pick a WhatsApp number from your contacts. Android's contact picker gives the App only the one number you select; the App does not read your contact list and the number is not sent to us.</li>
@@ -116,12 +124,13 @@
         <h2>4. Sharing</h2>
         <p>We do not sell or rent your information. We share it only with service providers that run the App for us:</p>
         <ul>
-            <li><strong>Supabase</strong> – hosts the product catalog, the items you add, sign-in accounts and shared lists (<a href="https://supabase.com/privacy">Supabase Privacy Policy</a>).</li>
+            <li><strong>Supabase</strong> – hosts the product catalog, the items you add, sign-in accounts, shared lists, name corrections and the daily photo-scan count (<a href="https://supabase.com/privacy">Supabase Privacy Policy</a>).</li>
             <li><strong>Google Sign-In</strong> – lets you sign in with your Google account for family sharing.</li>
+            <li><strong>Google Gemini API</strong> – reads the photos you choose to scan (<a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>).</li>
             <li><strong>Google Firebase and Google Ads</strong> – analytics, crash reporting and measuring our own ads (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps</a>).</li>
         </ul>
         <p>We may also disclose information if required by law.</p>
-        <p><strong>Links to other services.</strong> Some options open other apps or websites, for example Menu → How to use opens our demo video on YouTube, and sending a list to a shop opens WhatsApp. These open in the YouTube or WhatsApp app (or your browser); the App does not play the video itself and does not send your lists or personal information to YouTube. Your use of those services is governed by their own privacy policies, such as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for YouTube.</p>
+        <p><strong>Links to other services.</strong> Some options open other apps or websites, for example Menu → How to Use opens our demo video on YouTube, and sending a list to a shop opens WhatsApp. These open in the YouTube or WhatsApp app (or your browser); the App does not play the video itself and does not send your lists or personal information to YouTube. Your use of those services is governed by their own privacy policies, such as the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for YouTube.</p>
     </section>
 
     <section>
@@ -132,8 +141,9 @@
     <section>
         <h2>6. Your choices</h2>
         <ul>
-            <li>Adding photos and notes is optional.</li>
-            <li>You can deny or revoke the camera and microphone permissions at any time in your phone's settings; the rest of the App keeps working.</li>
+            <li>Adding photos and notes, scanning a paper list and sending name corrections are optional.</li>
+            <li>The weekly reminder can be turned off in Menu → Weekly Reminder or in your phone's notification settings.</li>
+            <li>You can deny or revoke the camera, microphone and notification permissions at any time in your phone's settings; the rest of the App keeps working.</li>
             <li>Signing in and sharing lists is optional. You can stop sharing a list or delete your account at any time in the App.</li>
             <li>You can turn off ad personalisation at <a href="https://myadcenter.google.com">myadcenter.google.com</a>, or delete or reset your advertising ID in your phone's settings (Settings → Privacy → Ads).</li>
             <li>To ask about or request deletion of information you submitted, contact us at the email below.</li>
